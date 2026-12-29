@@ -700,5 +700,11 @@
     "total": 17,
     "operational": 17,
     "avg_latency_ms": 216.8
+  },
+  {
+    "timestamp": "2026-12-29T16:40:54Z",
+    "total": 17,
+    "operational": 17,
+    "avg_latency_ms": 230.4
   }
 ]
